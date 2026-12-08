@@ -23,3 +23,6 @@ Edit `projects.json` for planning. To update displayed cards, mirror those chang
 
 ## Caveat
 Descriptions of skill enhancements reflect the prepared starter direction and previously reported commits. Verify individual repository code before claiming production readiness.
+
+## Visual update
+Premium editorial redesign: image-based hero, stronger typographic hierarchy, elevated cards, spacing, accessible reduced-motion styling and mobile layouts. Visual in this file was generated with Microsoft Copilot.
