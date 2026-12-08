@@ -1,36 +1,27 @@
 # Prashant Rajguru portfolio
 
-A polished, responsive, no-build static portfolio based on the supplied resume. Includes resume download, project filters, theme toggle, career history, and contact links.
+Static GitHub Pages website for `prashantyr/prashantrajguru.github.io`.
 
-## Preview locally on macOS
+## Deploy an update
 
-```bash
-cd site
-python3 -m http.server 8000
-```
-Open http://localhost:8000.
+Upload the **contents** of this package into the existing repository root, replacing `index.html`, `styles.css`, `script.js` and the resume in `assets/`. Commit to `main`. Existing GitHub Pages settings (`main` and `/ (root)`) remain unchanged.
 
-## Publish for free using GitHub Pages
+Published project site: https://prashantyr.github.io/prashantrajguru.github.io/
 
-1. Sign in to GitHub as `prashantyr` and create a **public** repository named `portfolio` (or another name).
-2. Upload **the contents of this `site` directory** to the repository root, including `index.html`, `styles.css`, `script.js`, and `assets/`.
-3. In the repository, go to **Settings > Pages**. Under **Build and deployment**, select **Deploy from a branch**, choose `main` and `/ (root)`, then save.
-4. After GitHub Pages publishes, visit `https://prashantyr.github.io/portfolio/` (if the repo is named `portfolio`). If the repo is named `prashantyr.github.io`, visit `https://prashantyr.github.io/` instead.
-5. Optional: add a custom domain in Pages settings and configure DNS with your domain registrar.
+## GitHub projects
 
-GitHub Pages is public. The PDF includes personal contact details. Remove anything you do not want public before publishing.
+`script.js` fetches public non-fork repositories from `https://api.github.com/users/prashantyr/repos?per_page=100&type=owner&sort=updated` in the visitor's browser. Each card links to the actual `html_url` from GitHub, not the repositories listing. Search, language filters, sorting, stars and updated dates are supported. Repositories are live, so newly published public repositories appear without editing the site, subject to GitHub API availability and rate limits. If API access fails, a GitHub profile fallback is displayed. If more than 100 repositories exist, pagination will need to be added.
 
-## Customize
+## Resume
 
-- Edit `index.html` for biography, achievements, experience, and contact details.
-- Edit the `projects` array in `script.js` to add, remove or revise project cards.
-- Project cards currently link to the GitHub repository listing, not unverified individual repository URLs. Replace each card's link with a verified repo URL when ready.
-- Replace `assets/Prashant_Rajguru_Resume.pdf` to update the downloadable resume.
-- Edit `styles.css` to change colors and layouts.
+The public PDF is named `Prashant Rajguru - FDE Director & Principal Resume.pdf`. The telephone number has been redacted from the PDF, while the email address is retained. Do not upload the original private resume in place of this redacted version.
 
-## Notes
+## Recommended next upgrades
 
-- Metrics and accomplishments are taken from the supplied resume and have not been independently verified.
-- The resume includes overlapping dates in its earlier roles; the site does not silently correct them.
-- No backend, API key, database, tracking, or contact form is required. GitHub Pages is suitable for this static site.
-- For a custom domain, social sharing preview image, or live GitHub API synchronization, additional configuration can be added later.
+- Curate a small featured-project section with verified demos, architecture diagrams and screenshots.
+- Add real certification/award evidence and publication links.
+- Add a professional headshot and an Open Graph social sharing image.
+- Configure a custom domain if desired.
+- Add privacy-conscious analytics and a contact form with spam controls if needed.
+
+No build step or paid hosting required.
