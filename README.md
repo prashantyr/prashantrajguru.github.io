@@ -1,27 +1,25 @@
-# Prashant Rajguru portfolio
+# Prashant Rajguru Portfolio | Static Curated Edition
 
-Static GitHub Pages website for `prashantyr/prashantrajguru.github.io`.
+## What changed
+- Replaced the API-dependent repository list with a static curated collection. No loading spinner, search box or sorting dropdown.
+- Grouped seven selected engineering repositories by RAG, Document AI, LLMOps, Security, MCP and FinOps.
+- Displayed **all six** delivery skills with original idea, enhancements, current implementation and exact repository links.
+- Preserved professional career, impact, contact, dark/light mode and a redacted public resume.
 
-## Deploy an update
+## Manual upload to GitHub Pages
+1. Extract this ZIP.
+2. Open `prashantyr/prashantrajguru.github.io` in GitHub.
+3. Upload **the extracted files and assets folder** into the repository root, replacing `index.html`, `script.js` and `styles.css`.
+4. Commit to `main`; keep Pages set to `main` and `/ (root)`.
+5. Open https://prashantyr.github.io/prashantrajguru.github.io/ and hard-refresh.
 
-Upload the **contents** of this package into the existing repository root, replacing `index.html`, `styles.css`, `script.js` and the resume in `assets/`. Commit to `main`. Existing GitHub Pages settings (`main` and `/ (root)`) remain unchanged.
+The site has **no runtime GitHub API dependency**. Project data is embedded in `script.js`; the readable catalog is `projects.json`.
 
-Published project site: https://prashantyr.github.io/prashantrajguru.github.io/
+## Privacy
+The included PDF is a public copy with the phone number removed and email retained. Do not accidentally upload the original private PDF.
 
-## GitHub projects
+## Editing
+Edit `projects.json` for planning. To update displayed cards, mirror those changes into the `DATA` object at the beginning of `script.js` (the static build deliberately does not fetch JSON at runtime).
 
-`script.js` fetches public non-fork repositories from `https://api.github.com/users/prashantyr/repos?per_page=100&type=owner&sort=updated` in the visitor's browser. Each card links to the actual `html_url` from GitHub, not the repositories listing. Search, language filters, sorting, stars and updated dates are supported. Repositories are live, so newly published public repositories appear without editing the site, subject to GitHub API availability and rate limits. If API access fails, a GitHub profile fallback is displayed. If more than 100 repositories exist, pagination will need to be added.
-
-## Resume
-
-The public PDF is named `Prashant Rajguru - FDE Director & Principal Resume.pdf`. The telephone number has been redacted from the PDF, while the email address is retained. Do not upload the original private resume in place of this redacted version.
-
-## Recommended next upgrades
-
-- Curate a small featured-project section with verified demos, architecture diagrams and screenshots.
-- Add real certification/award evidence and publication links.
-- Add a professional headshot and an Open Graph social sharing image.
-- Configure a custom domain if desired.
-- Add privacy-conscious analytics and a contact form with spam controls if needed.
-
-No build step or paid hosting required.
+## Caveat
+Descriptions of skill enhancements reflect the prepared starter direction and previously reported commits. Verify individual repository code before claiming production readiness.
