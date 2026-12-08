@@ -26,3 +26,9 @@ Descriptions of skill enhancements reflect the prepared starter direction and pr
 
 ## Visual update
 Premium editorial redesign: image-based hero, stronger typographic hierarchy, elevated cards, spacing, accessible reduced-motion styling and mobile layouts. Visual in this file was generated with Microsoft Copilot.
+
+## Repository link behavior
+All project and skill links navigate in the same tab to avoid blocked new-tab navigation in embedded browsers. If an enterprise browser still blocks GitHub, use the GitHub profile directly in a standard browser. The website cannot override browser security policy.
+
+## Additional sections
+Added a four-step delivery approach, architecture principles and education.
