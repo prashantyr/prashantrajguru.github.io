@@ -32,3 +32,6 @@ All project and skill links navigate in the same tab to avoid blocked new-tab na
 
 ## Additional sections
 Added a four-step delivery approach, architecture principles and education.
+
+## December layout correction
+Removed the decorative image frame entirely to avoid a blank asset box when GitHub Pages files are incomplete. Replaced it with a CSS-only editorial focus panel. Reduced hero height, section padding, card padding and category gaps across desktop and mobile. This version does not require the AI sculpture asset.
