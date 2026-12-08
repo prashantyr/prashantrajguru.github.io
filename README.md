@@ -14,3 +14,12 @@ Upload **all** files and folders in this package to the root of `prashantyr/pras
 The presentations use conceptual visuals with narration and a progress indicator, not screen-recorded application demos. Content describes architecture patterns and verification recommendations, not unverified performance outcomes. No third-party video service, login or runtime API is required.
 
 Visual in this file was generated with Microsoft Copilot.
+
+## Updated animated presentations
+Three 6-scene animated MP4s now use a UK English female synthetic voice (eSpeak NG en-gb+f3). Each scene changes its title and technical architecture stage, with a subtle animated zoom. Narration is tied to the public repository README and documented implementation details, including important limitations.
+
+## Updated animated presentations
+Three 6-scene animated MP4s now use a UK English female synthetic voice (eSpeak NG en-gb+f3). Each scene changes its title and technical architecture stage, with a subtle animated zoom. Narration is tied to the public repository README and documented implementation details, including important limitations.
+
+## Updated animated presentations
+Three 6-scene animated MP4s now use a UK English female synthetic voice (eSpeak NG en-gb+f3). Each scene changes its title and technical architecture stage, with a subtle animated zoom. Narration is tied to the public repository README and documented implementation details, including important limitations.
